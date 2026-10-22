@@ -4,7 +4,9 @@ import SwiftData
 @main struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            JournalRoot()
+            // Experiment: the Field Notes memo book replaces the journal UI.
+            // Swap back to `JournalRoot()` to restore it.
+            FieldNotesBookView()
         }
     }
 }
