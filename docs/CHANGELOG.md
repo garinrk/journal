@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Renamed the Xcode project, target, and source folder from the template
+  defaults (`Untitled Project` / `MyApp`) to `Journal`.
+
 ## 2026-10-22 — Initial prototype
 
 First working version of the journal.
@@ -26,4 +33,3 @@ First working version of the journal.
 - The iCloud capability isn't added to the target yet, so sync is local-only.
 - Entries can't be edited or deleted.
 - No automated tests yet.
-- Project and target still use template names.

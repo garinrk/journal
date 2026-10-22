@@ -7,8 +7,7 @@ reading — or writing — on the other.
 
 Built with SwiftUI and SwiftData, with optional iCloud sync.
 
-> **Status:** early prototype. The Xcode project and target are still named
-> `Untitled Project` / `MyApp`.
+> **Status:** early prototype.
 
 ## Features
 
@@ -43,8 +42,8 @@ design is built and tested for iPhone.
 
 ## Getting started
 
-1. Clone the repo and open `Untitled Project.xcodeproj` in Xcode.
-2. Select the `MyApp` scheme and an iPhone simulator or device.
+1. Clone the repo and open `Journal.xcodeproj` in Xcode.
+2. Select the `Journal` scheme and an iPhone simulator or device.
 3. Build and run (⌘R).
 
 To try the open-phone layout without a foldable, run on an iPad simulator or
@@ -64,7 +63,7 @@ store currently stays local even with the sync toggle on. To turn it on:
 ## Project structure
 
 ```
-MyApp/
+Journal/
 ├── MyApp.swift            App entry point; JournalRoot owns the model container
 ├── ContentView.swift      Chooses closed vs. open layout and routes between pages
 ├── ComposerView.swift     The writing page
@@ -84,7 +83,6 @@ together and [docs/CHANGELOG.md](docs/CHANGELOG.md) for what's been built so far
 
 ## Roadmap ideas
 
-- Rename the project and target from the template defaults.
 - Add the iCloud capability and verify sync across devices.
 - Edit and delete entries.
 - Unit tests (Swift Testing) for `Entry(text:)`, `excerpt`, and
