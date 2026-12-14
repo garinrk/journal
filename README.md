@@ -9,6 +9,14 @@ Built with SwiftUI and SwiftData, with optional iCloud sync.
 
 > **Status:** early prototype.
 
+## Screenshots
+
+| Closed: the composer | Open: table of contents and entry |
+| --- | --- |
+| <img src="docs/screenshots/closed-composer.png" alt="Closed phone showing the single-page composer with the prompt 'what do you want to remember today?'" width="260"> | <img src="docs/screenshots/open-book.png" alt="Open phone showing the table of contents on the left page and an entry on the right page" width="520"> |
+
+Captured in the iPhone Duo simulator (iOS 27.2) with the built-in sample entries.
+
 ## Features
 
 - **Closed-phone composer** — a single writing page with a blinking `_` caret.
