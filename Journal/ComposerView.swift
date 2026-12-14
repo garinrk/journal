@@ -16,6 +16,14 @@ struct ComposerView: View {
     @State private var screenHeight: CGFloat = 0
     @State private var contentTopY: CGFloat = 0
 
+    /// The writing column's widest extent. The page is centred on the full
+    /// screen, ignoring side insets: on a closed foldable the status bar sits
+    /// in a column on one side, and centring inside the remaining space
+    /// pushed the prompt visibly off-centre. The cap keeps the column clear
+    /// of that status column (and of a landscape notch) while staying wide
+    /// enough for the resting prompt to wrap onto two lines.
+    private let maxColumnWidth: CGFloat = 320
+
     // Title sizes scale with Dynamic Type, relative to their base styles.
     @ScaledMetric(relativeTo: .largeTitle) private var restingTitleSize: CGFloat = 34
     @ScaledMetric(relativeTo: .title3) private var writingTitleSize: CGFloat = 20
@@ -83,6 +91,7 @@ struct ComposerView: View {
                             .frame(height: 1)
                             .id("end")
                     }
+                    .frame(maxWidth: maxColumnWidth)
                     .padding(.horizontal, 32)
                     .padding(.top, topPadding)
                     .padding(.bottom, 32)
@@ -99,6 +108,9 @@ struct ComposerView: View {
                             .transition(.move(edge: .bottom).combined(with: .opacity))
                     }
                 }
+                // Lay out across the full width so the column and the commit
+                // button are centred on the screen, not beside a side inset.
+                .ignoresSafeArea(.container, edges: .horizontal)
                 // Tapping empty paper dismisses the keyboard.
                 .contentShape(Rectangle())
                 .onTapGesture { isFocused = false }
